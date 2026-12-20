@@ -186,3 +186,6 @@ server.listen(PORT, () => {
   console.log("Keys API listening on port " + PORT);
   console.log("Admin password: " + (process.env.ADMIN_PASSWORD ? "(من متغير البيئة)" : ADMIN_PASSWORD + " -- غيّره بمتغير البيئة ADMIN_PASSWORD"));
 });
+app.get('/', (req, res) => {
+  res.json({ ok: true, message: 'Server is running' });
+});
